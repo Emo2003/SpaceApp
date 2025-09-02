@@ -1,16 +1,15 @@
-# space
 
-A new Flutter project.
 
-## Getting Started
+# Space 3D App 🌌🚀
 
-This project is a starting point for a Flutter application.
+**Space 3D App** is a Flutter application that lets users explore the solar system through an **interactive PageView of planets** with **3D models** and detailed descriptions. Each planet can be rotated and zoomed, providing an immersive learning experience about the solar system.
 
-A few resources to get you started if this is your first Flutter project:
+### Features
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+* **3D Planet Models**: View planets in full 3D with interactive rotation and zoom.
+* **PageView Navigation**: Swipe horizontally to explore different planets.
+* **Detailed Descriptions**: Learn about each planet’s characteristics like distance from the sun, gravity, orbital period, and more.
+* **Educational & Interactive**: Ideal for students, astronomy enthusiasts, and curious minds.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+**Tech Stack:** Flutter, Dart, 3D Rendering
+
